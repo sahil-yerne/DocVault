@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand Palette (Dark Mode tuned soft backgrounds) -->
+    <color name="vault_primary">#3563E9</color>
+    <color name="vault_primary_dark">#60A5FA</color>
+    <color name="vault_primary_soft">#1E2E5C</color>
+    <color name="vault_secondary">#60A5FA</color>
+    <color name="vault_accent">#12B76A</color>
+    <color name="vault_accent_soft">#0D3321</color>
+    <color name="vault_destructive">#F04438</color>
+    <color name="vault_destructive_soft">#3B1715</color>
+    <color name="vault_warning">#F79009</color>
+    <color name="vault_warning_soft">#3B2609</color>
+    <color name="vault_purple">#9B8AFB</color>
+    <color name="vault_purple_soft">#28204A</color>
+    <color name="vault_teal">#2ED3B7</color>
+    <color name="vault_teal_soft">#0F332E</color>
+
+    <!-- Dark Mode Surfaces & Typography -->
+    <color name="vault_background">#101828</color>
+    <color name="vault_card_background">#1D2939</color>
+    <color name="vault_surface_variant">#253347</color>
+    <color name="vault_input_bg">#182230</color>
+    <color name="vault_border">#344054</color>
+    <color name="vault_divider">#2B3748</color>
+    <color name="vault_text_primary">#F9FAFB</color>
+    <color name="vault_text_secondary">#98A2B3</color>
+    <color name="vault_text_tertiary">#667085</color>
+    <color name="vault_nav_bg">#1D2939</color>
+    <color name="vault_nav_active">#60A5FA</color>
+    <color name="vault_nav_inactive">#98A2B3</color>
+    <color name="vault_progress_track">#344054</color>
+    <color name="vault_chip_selected_bg">#1E2E5C</color>
+    <color name="vault_chip_unselected_bg">#1D2939</color>
+</resources>
